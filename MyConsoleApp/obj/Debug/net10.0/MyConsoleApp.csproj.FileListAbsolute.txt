@@ -1,0 +1,14 @@
+C:\Users\eseeg\OneDrive\Documents\School_BYU-I\cse325\MyConsoleApp\bin\Debug\net10.0\MyConsoleApp.exe
+C:\Users\eseeg\OneDrive\Documents\School_BYU-I\cse325\MyConsoleApp\bin\Debug\net10.0\MyConsoleApp.deps.json
+C:\Users\eseeg\OneDrive\Documents\School_BYU-I\cse325\MyConsoleApp\bin\Debug\net10.0\MyConsoleApp.runtimeconfig.json
+C:\Users\eseeg\OneDrive\Documents\School_BYU-I\cse325\MyConsoleApp\bin\Debug\net10.0\MyConsoleApp.dll
+C:\Users\eseeg\OneDrive\Documents\School_BYU-I\cse325\MyConsoleApp\bin\Debug\net10.0\MyConsoleApp.pdb
+C:\Users\eseeg\OneDrive\Documents\School_BYU-I\cse325\MyConsoleApp\obj\Debug\net10.0\MyConsoleApp.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\eseeg\OneDrive\Documents\School_BYU-I\cse325\MyConsoleApp\obj\Debug\net10.0\MyConsoleApp.AssemblyInfoInputs.cache
+C:\Users\eseeg\OneDrive\Documents\School_BYU-I\cse325\MyConsoleApp\obj\Debug\net10.0\MyConsoleApp.AssemblyInfo.cs
+C:\Users\eseeg\OneDrive\Documents\School_BYU-I\cse325\MyConsoleApp\obj\Debug\net10.0\MyConsoleApp.csproj.CoreCompileInputs.cache
+C:\Users\eseeg\OneDrive\Documents\School_BYU-I\cse325\MyConsoleApp\obj\Debug\net10.0\MyConsoleApp.dll
+C:\Users\eseeg\OneDrive\Documents\School_BYU-I\cse325\MyConsoleApp\obj\Debug\net10.0\refint\MyConsoleApp.dll
+C:\Users\eseeg\OneDrive\Documents\School_BYU-I\cse325\MyConsoleApp\obj\Debug\net10.0\MyConsoleApp.pdb
+C:\Users\eseeg\OneDrive\Documents\School_BYU-I\cse325\MyConsoleApp\obj\Debug\net10.0\MyConsoleApp.genruntimeconfig.cache
+C:\Users\eseeg\OneDrive\Documents\School_BYU-I\cse325\MyConsoleApp\obj\Debug\net10.0\ref\MyConsoleApp.dll
